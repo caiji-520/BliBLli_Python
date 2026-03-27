@@ -20,5 +20,8 @@ jerry.eat()
 jerry.drink()
 print(jerry)
 
+var = id(tom) == id(jerry)
+print( var)
+
 snow = jerry
 print(snow) # 与 jerry 指向同一个地址

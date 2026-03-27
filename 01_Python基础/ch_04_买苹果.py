@@ -9,3 +9,12 @@ price = float(price_str)
 weight = float(weight_str)
 money = price * weight
 print(money)
+
+
+
+"""
+price = float(price_str)
+类型转换 str -> float对象的流程
+
+1、
+"""

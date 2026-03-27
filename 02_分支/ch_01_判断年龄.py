@@ -7,3 +7,13 @@ if age >= 18:
     print("Welcome!")
 
 print("OK")
+
+
+name = "小王"
+if name == "小明":
+
+    print("找到小明了")
+elif name == "小王":
+    print("找到小王了")
+else:
+    print("not find")

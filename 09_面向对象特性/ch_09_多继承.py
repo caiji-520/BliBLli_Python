@@ -15,7 +15,7 @@ class B:
         print("B -- test 方法")
 
 
-class C(A, B):
+class C(B,A):
     """多继承可以让子类对象，同时具有多个父类的属性和方法"""
     pass
 

@@ -1,6 +1,7 @@
 class MusicPlayer(object):
 
     # 记录第一个被创建对象的引用
+    #类对象
     instance = None
 
     def __new__(cls, *args, **kwargs):

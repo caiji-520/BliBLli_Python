@@ -8,7 +8,7 @@ class Cat:
         print("%s 走了" % self.name)
 
     def __str__(self):
-        
+
         # 必须返回一个字符串
         return "我是小猫[%s]" % self.name
 

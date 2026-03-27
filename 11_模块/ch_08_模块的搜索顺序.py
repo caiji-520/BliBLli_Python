@@ -1,6 +1,7 @@
 import random
 
 print(random.__file__)  # D:\Python\Anaconda\lib\random.py
+# print(random.__doc__)  # D:\Python\Anaconda\lib\random.py
 
 rand = random.randint(0, 10)
 

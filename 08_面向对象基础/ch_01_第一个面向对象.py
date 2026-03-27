@@ -11,6 +11,8 @@ class Cat:
 # 创建猫对象
 tom = Cat()
 
+# print(dir(tom))
+
 tom.eat()
 tom.drink()
 

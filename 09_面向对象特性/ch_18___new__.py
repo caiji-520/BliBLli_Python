@@ -1,4 +1,4 @@
-class MusicPlayer:
+class MusicPlayer(object):
 
     def __new__(cls, *args, **kwargs):
         # 1.创建对象时，new方法会被自动调用

@@ -1,6 +1,9 @@
 class Cat:
     """这是一个猫类"""
 
+    # def __new__(cls, *args, **kwargs):
+    #     print("创建对象，分配空间")
+
     def __init__(self):
         print("调用初始化方法")
         self.name = "Tom"
@@ -12,3 +15,5 @@ class Cat:
 tom = Cat()
 print(tom.name)
 tom.eat()
+
+print(dir(tom))

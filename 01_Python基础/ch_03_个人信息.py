@@ -11,9 +11,22 @@
 # 自动推导出变量中保存数据的准确类型
 
 name = "小明"
+print(id( name))
+name = "hwh"
+print(id( name))
+
 age = 18
+print(id( age))
+age = 20
+print(id( age))
+
 # bool 表示是一个布尔类型，真 True 或者假 False
 gender = True
 height = 1.75
 weight = 75.0
 print(name)
+
+var = height + weight
+print(type(var))
+
+print(float.__class__)

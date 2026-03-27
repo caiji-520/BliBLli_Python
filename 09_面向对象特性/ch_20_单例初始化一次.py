@@ -7,15 +7,18 @@ class MusicPlayer(object):
     init_flag = False
 
     def __new__(cls, *args, **kwargs):
+        print("__new__")
         # 1.判断类属性是否是空对象
         if cls.instance is None:
             # 2.调用父类的方法，为第一个对象分配空间
+            print("object__new__")
             cls.instance = super().__new__(cls)
 
         # 3.返回类属性保存的对象引用
         return cls.instance
 
     def __init__(self, name: str) -> None:
+        print("__init__")
         # 1.判断是否执行过初始化动作
         if MusicPlayer.init_flag:
             return

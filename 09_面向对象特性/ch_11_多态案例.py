@@ -1,3 +1,11 @@
+"""
+**以继承和重写父类方法为前提**
+
+1、XiaoTianDog继承父类Dog和重写game()方法
+2、父类指向子类的引用即多态
+
+"""
+
 class Dog(object):
 
     def __init__(self, name) -> None:
@@ -31,5 +39,8 @@ wangcai = XiaoTianDog("飞天旺财")
 # 2.创建一个 小明 对象
 xiaoming = Person("小明")
 
+dog = Dog("旺财")
+
 # 3.让小明调用和狗玩的方法
 xiaoming.game_with_dog(wangcai)
+xiaoming.game_with_dog(dog)

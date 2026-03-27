@@ -34,3 +34,6 @@ xtq = XiaoTianQuan()
 # 如果子类中，重写了父类的方法
 # 再使用子类对象调用方法时，会调用子类中重写的方法
 xtq.bark()
+
+puppy = Dog()
+puppy.bark()

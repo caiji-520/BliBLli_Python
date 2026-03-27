@@ -21,3 +21,21 @@ tool2 = Tool("榔头")
 
 # 调用类方法
 Tool.show_tool_count()
+
+
+
+class Animal(object):
+    name = "动物"
+
+    def __init__(self, name, age) -> None:
+        self.name = name
+        self.age = age
+
+    @classmethod
+    def show_name(cls):
+        print("我的名字是 %s" % cls.name)
+
+
+animal = Animal("小猫", 18)
+animal.show_name()
+Animal.show_name()

@@ -1,6 +1,10 @@
-import ch_message
+from .ch_message import *
 
-ch_message.send_message.send("hello")
+send_message.send("hello")
 
-txt = ch_message.receive_message.receive()
+txt = receive_message.receive()
+
 print(txt)
+
+
+# _internal.demo1("ch_message")

@@ -12,10 +12,16 @@ class Game(object):
     
     @classmethod
     def show_top_score(cls):
+        cls.show_score()
         print("历史记录 %d" % cls.top_score)
 
+    @classmethod
+    def show_score(cls):
+        print("11 %d")
+
     def start_game(self):
-        print("%s 开始游戏" % self.player_name)
+        Game.show_top_score()
+        print("%s 开始游戏 %d" % (self.player_name, Game.top_score))
 
 
 # 1.查看游戏的帮助信息
